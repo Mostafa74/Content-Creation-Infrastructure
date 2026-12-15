@@ -1,0 +1,24 @@
+# مفيش أسرار في المستودع
+.env
+.env.*
+
+# مخرجات الشغل
+work/
+output/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.srt.bak
+
+# موديلات محلية
+models/
+*.onnx
+*.gguf
+*.bin
+
+# بايثون
+__pycache__/
+*.pyc
+.venv/
+venv/
