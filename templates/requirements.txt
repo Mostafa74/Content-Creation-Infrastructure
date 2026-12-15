@@ -1,0 +1,8 @@
+# مكاتب بايثون المستخدمة في القوالب — كلها مفتوحة المصدر ومجانية
+faster-whisper>=1.0.0      # MIT
+trafilatura>=1.8.0         # Apache-2.0
+piper-tts>=1.2.0           # GPL-3.0
+rembg>=2.0.50              # MIT
+Pillow>=10.0.0             # MIT-CMU
+moviepy>=1.0.3             # MIT
+ffmpeg-python>=0.2.0       # Apache-2.0
